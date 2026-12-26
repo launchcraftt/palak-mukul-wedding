@@ -128,13 +128,15 @@ a,button{font:inherit;color:inherit}
 .day{display:flex;align-items:center;gap:16px;margin:46px 0 22px;font-family:var(--serif);font-size:clamp(24px,5vw,32px)}
 .day:after{content:'';flex:1;height:1px;background:var(--line)}
 .day small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-.eg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.eg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:860px;margin:0 auto}
+@media(max-width:640px){.eg{grid-template-columns:minmax(0,1fr)}}
+.ev .day{max-width:860px;margin-left:auto;margin-right:auto}
 .ec{background:var(--paper);border:1px solid #b58a4c45;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s,box-shadow .5s}
 .ec:hover{transform:translateY(-6px);box-shadow:0 22px 46px #324d4718}
-.ec .im{aspect-ratio:16/10;overflow:hidden;position:relative}
+.ec .im{aspect-ratio:4/5;flex:none;overflow:hidden;position:relative}
 .ec .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
-.ec:hover .im img{transform:scale(1.07)}
-.ec .im:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,#fffaf0)}
+.ec:hover .im img{transform:scale(1.03)}
+.ec .im:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 86%,#fffaf0)}
 .eb{padding:6px 24px 24px;display:flex;flex-direction:column;flex:1}
 .eb h3{font-size:36px;line-height:1.1}
 .eb .d{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin-top:6px}
@@ -294,25 +296,25 @@ footer small{display:block;margin-top:8px;font-family:var(--sans);font-size:10px
   <div class="day reveal"><div><small>Day one</small>Monday, 15 February</div></div>
   <div class="eg">
    <article class="ec reveal" data-ev="Tilak|20270215T110000|20270215T130000">
-    <div class="im"><img data-i="pav" alt="" style="object-position:50% 58%"></div>
+    <div class="im"><img data-i="pav" alt="" style="object-position:50% 70%"></div>
     <div class="eb"><h3>Tilak</h3><div class="d">Monday · 15 February 2027</div><span class="t">11:00 AM – 1:00 PM</span>
      <p>The celebrations begin with tilak and the blessings of our elders.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
    </article>
    <article class="ec reveal" style="--d:.12s" data-ev="Mehndi & Sangeet|20270215T140000|20270215T170000">
-    <div class="im"><img data-i="night" alt="" style="object-position:50% 62%"></div>
+    <div class="im"><img data-i="night" alt="" style="object-position:50% 80%"></div>
     <div class="eb"><h3>Mehndi & Sangeet</h3><div class="d">Monday · 15 February 2027</div><span class="t">2:00 PM – 5:00 PM</span>
      <p>An afternoon of mehndi, music, dance and colour.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
    </article>
    <article class="ec reveal" data-ev="Ring Ceremony|20270215T190000|20270215T220000">
-    <div class="im"><img data-i="flower" alt="" style="object-position:50% 78%"></div>
+    <div class="im"><img data-i="flower" alt="" style="object-position:50% 100%"></div>
     <div class="eb"><h3>Ring Ceremony</h3><div class="d">Monday · 15 February 2027</div><span class="t">7:00 PM – 10:00 PM</span>
      <p>Join us as Palak and Mukul exchange rings.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
    </article>
    <article class="ec reveal" style="--d:.12s" data-ev="Dinner · Day One|20270215T220000|20270215T233000">
-    <div class="im"><img data-i="night" alt="" style="object-position:50% 62%"></div>
+    <div class="im"><img data-i="night" alt="" style="object-position:50% 80%"></div>
     <div class="eb"><h3>Dinner · Day One</h3><div class="d">Monday · 15 February 2027</div><span class="t">10:00 PM onwards</span>
      <p>Sit down with us and enjoy the feast.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
@@ -322,25 +324,25 @@ footer small{display:block;margin-top:8px;font-family:var(--sans);font-size:10px
   <div class="day reveal"><div><small>Day two</small>Tuesday, 16 February</div></div>
   <div class="eg">
    <article class="ec reveal" data-ev="Haldi|20270216T110000|20270216T130000">
-    <div class="im"><img data-i="flower" alt="" style="object-position:50% 78%"></div>
+    <div class="im"><img data-i="flower" alt="" style="object-position:50% 100%"></div>
     <div class="eb"><h3>Haldi</h3><div class="d">Tuesday · 16 February 2027</div><span class="t">11:00 AM – 1:00 PM</span>
      <p>A sunny morning of turmeric, blessings and laughter.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
    </article>
    <article class="ec reveal" style="--d:.12s" data-ev="Varmala|20270216T180000|20270216T200000">
-    <div class="im"><img data-i="pav" alt="" style="object-position:50% 58%"></div>
+    <div class="im"><img data-i="pav" alt="" style="object-position:50% 70%"></div>
     <div class="eb"><h3>Varmala</h3><div class="d">Tuesday · 16 February 2027</div><span class="t">6:00 PM – 8:00 PM</span>
      <p>The exchange of garlands, with all our loved ones around.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
    </article>
    <article class="ec reveal" data-ev="Dinner · Day Two|20270216T203000|20270216T223000">
-    <div class="im"><img data-i="night" alt="" style="object-position:50% 62%"></div>
+    <div class="im"><img data-i="night" alt="" style="object-position:50% 80%"></div>
     <div class="eb"><h3>Dinner · Day Two</h3><div class="d">Tuesday · 16 February 2027</div><span class="t">8:30 PM – 10:30 PM</span>
      <p>Dinner with family and friends.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
    </article>
    <article class="ec reveal" style="--d:.12s" data-ev="Vivah Samaroh|20270216T223000|20270217T013000">
-    <div class="im"><img data-i="flower" alt="" style="object-position:50% 78%"></div>
+    <div class="im"><img data-i="flower" alt="" style="object-position:50% 100%"></div>
     <div class="eb"><h3>Vivah Samaroh</h3><div class="d">Tuesday · 16 February 2027</div><span class="t">10:30 PM onwards</span>
      <p>With the blessings of our elders, join us as two hearts become one.</p>
      <div class="acts"><a class="lnk" target="_blank" rel="noopener" data-map="v">Open in Maps ↗</a><button class="lnk cal">+ Add to calendar</button></div></div>
